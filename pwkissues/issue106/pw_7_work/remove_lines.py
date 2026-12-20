@@ -211,7 +211,7 @@ def remove_lnums(lines,lnumstr):
   ilines = [int(lnum) for lnum in lnums]
  newlines = []
  for iline,line in enumerate(lines):
-  if iline in ilines:
+  if iline + 1 in ilines:
    lnum = iline + 1
    print('remove_lnums: line # ',lnum)
   else:

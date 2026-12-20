@@ -10,6 +10,9 @@ ready for a dated entry.
 
 ## [Unreleased]
 
+### Fixed
+- Nightly bug hunt (20-12-2026): fixed a 1-based line-number off-by-one in [`pwkissues/issue106/pw_7_work/remove_lines.py`](https://github.com/gasyoun/PWK/blob/main/pwkissues/issue106/pw_7_work/remove_lines.py) `remove_lnums()` — asked to delete lines "2,3" it deleted lines 3,4 (silent data loss in the issue-106 correction workflow); also re-landed the 18-12-2026 fix that had only ever existed on an orphan branch. Full findings: [`BUGHUNT-FINDINGS-PWK-bughunt-20.12.2026.md`](https://github.com/gasyoun/PWK/blob/main/BUGHUNT-FINDINGS-PWK-bughunt-20.12.2026.md).
+
 ## [1.0.1] - 2026-08-30
 ### Added
 - Front-matter OCR methods note and cite path: [`prefaces/METHODS.md`](https://github.com/sanskrit-lexicon/PWK/blob/main/prefaces/METHODS.md) (scan source, engines A/B, translation policy, BibTeX); root [`CITATION.cff`](https://github.com/sanskrit-lexicon/PWK/blob/main/CITATION.cff) expanded with OCR identifiers and dual-cite message (H1558).
