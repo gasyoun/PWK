@@ -12,7 +12,7 @@ _Created: 20-12-2026 · Last updated: 20-12-2026_
 
 ## Elapsed
 
-Total wall time: ~27 minutes (hunt 17, report+fix+landing 10)
+Total wall time: ~13 minutes (hunt ~8, report+fix+land ~5)
 
 ---
 
